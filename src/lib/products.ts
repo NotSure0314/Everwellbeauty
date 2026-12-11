@@ -8,7 +8,7 @@ import hero from "@/assets/hero.jpg";
 // Add new products to this list — every page reads from it.
 export type Product = {
   slug: string;
-  handle: string; // Shopify product handle
+  handle: string; // Product handle
   name: string;
   short: string;
   tagline: string;

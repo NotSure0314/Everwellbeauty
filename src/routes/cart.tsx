@@ -10,7 +10,7 @@ export const Route = createFileRoute("/cart")({
       { title: "Your Bag — Everwell Beauty" },
       { name: "description", content: "Review the items in your Everwell Beauty bag." },
       { property: "og:title", content: "Your Bag — Everwell Beauty" },
-      { property: "og:description", content: "Review your bag and check out securely." },
+      { property: "og:description", content: "Review your bag before checkout." },
       { name: "robots", content: "noindex" },
     ],
   }),
@@ -57,7 +57,7 @@ function CartPage() {
         <ShippingProgress subtotal={subtotal} />
         <div className="flex justify-between text-lg"><span>Subtotal</span><span>{formatPrice(subtotal)}</span></div>
         <p className="text-sm text-muted-foreground">Shipping and discounts calculated at checkout.</p>
-        <Link to="/checkout" className="btn-primary w-full"><Lock className="h-4 w-4" /> Secure checkout</Link>
+        <Link to="/checkout" className="btn-primary w-full"><Lock className="h-4 w-4" /> Checkout</Link>
       </aside>
     </section>
   );

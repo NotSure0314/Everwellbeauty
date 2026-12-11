@@ -183,7 +183,7 @@ function CartDrawer() {
                 <span className="font-medium">{formatPrice(subtotal)}</span>
               </div>
               <Link to="/checkout" className="btn-primary w-full" onClick={() => setOpen(false)}>
-                <Lock className="h-4 w-4" /> Secure checkout
+                <Lock className="h-4 w-4" /> Checkout
               </Link>
               <Link to="/cart" className="block text-center text-sm underline" onClick={() => setOpen(false)}>View full bag</Link>
             </div>
@@ -198,7 +198,6 @@ export function TrustBar() {
   const items = [
     { icon: Truck, title: "Free shipping over $40", body: "Ships in 1–2 business days" },
     { icon: RotateCcw, title: "30-day returns", body: "Love it or send it back" },
-    { icon: Lock, title: "Secure checkout", body: "Encrypted, private payments" },
   ];
   return (
     <div className="grid gap-6 sm:grid-cols-3">
