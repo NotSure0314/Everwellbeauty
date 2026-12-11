@@ -77,7 +77,7 @@ function ProductPage() {
             </button>
           </div>
           <p className="mt-4 flex items-center gap-2 text-xs text-muted-foreground">
-            <Lock className="h-3.5 w-3.5" /> Secure checkout · Free shipping over $40 · 30-day returns
+            Free shipping over $40 · 30-day returns
           </p>
         </div>
       </section>

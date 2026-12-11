@@ -16,7 +16,7 @@ const faqs = [
   ["How long does shipping take?", "Orders ship within 1–2 business days. Standard delivery usually arrives in 3–7 business days within the US."],
   ["How much is shipping?", "Shipping is free on orders over $40. Below that, standard shipping is a flat $4.95."],
   ["What is your return policy?", "If you're not happy, return unused items within 30 days of delivery for a full refund."],
-  ["Is checkout secure?", "Yes. Payments are encrypted and we never store your card details."],
+  ["Is checkout available?", "Checkout is not set up yet. We're working on a new payment provider, and your bag is saved on this device."],
   ["Do you ship internationally?", "We currently ship within the US, with more countries coming soon."],
 ];
 
